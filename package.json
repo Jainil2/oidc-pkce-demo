@@ -1,0 +1,14 @@
+{
+  "name": "oidc-pkce-demo",
+  "version": "1.0.0",
+  "description": "Minimal OAuth 2.0 / OIDC Authorization Code + PKCE flow, with the security steps explained.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node pkce.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
